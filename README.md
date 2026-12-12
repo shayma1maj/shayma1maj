@@ -18,4 +18,4 @@ Python (with NumPy and pandas), scikit-learn, Power BI, SQL, Java, C and C++, PH
 
 I speak Arabic, French and English.
 
-You can find me on [LinkedIn](https://www.linkedin.com/in/shayma-majdoub-434225456).
+You can find me on [LinkedIn](https://www.linkedin.com/in/shayma-majdoub).
