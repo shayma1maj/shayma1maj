@@ -1,6 +1,6 @@
 # Hi, I'm Shayma
 
-I'm in my second year of the engineering cycle in Data Science and AI at ESPRIM (Monastir, Tunisia). Before that I did two years of integrated prep at the same school, where I learned programming with C, C++ and Python (basics, then advanced Python).
+I'm in my second year of the engineering cycle in Data Science and AI at ESPRIM (Monastir, Tunisia), after two years of integrated prep at the same school.
 
 These days I'm mostly working on machine learning and business intelligence. I'm looking for a summer internship in 2027, ideally in data or AI.
 
