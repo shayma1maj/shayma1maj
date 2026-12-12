@@ -14,7 +14,7 @@ These days I'm mostly working on machine learning and business intelligence. I'm
 
 ## What I work with
 
-Python, pandas, scikit-learn, Power BI, SQL, Java, C++, PHP with Symfony, Docker and Git.
+Python (with NumPy and pandas), scikit-learn, Power BI, SQL, Java, C and C++, PHP with Symfony, HTML and CSS, Linux, Docker and Git.
 
 I speak Arabic, French and English.
 
