@@ -2,7 +2,7 @@
 
 I'm in my second year of the engineering cycle in Data Science and AI at ESPRIM (Monastir, Tunisia), after two years of integrated prep at the same school.
 
-These days I'm mostly working on machine learning and business intelligence. I'm looking for a summer internship in 2027, ideally in data or AI.
+These days I'm mostly working on machine learning and business intelligence. I'm looking for a summer internship in 2027, ideally in data or AI. Right now I'm learning more about model evaluation and deep learning, and I like projects where I can work with real data.
 
 ## Projects
 
